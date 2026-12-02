@@ -9,7 +9,7 @@ export const business: BusinessInfo = {
   businessDescription:
     "Sri Saravana's Textiles is a textile and clothing store located on Middle Street, Rameswaram, Tamil Nadu. Explore clothing and textile collections at our shop, and visit us to see what is currently available.",
   telephone: "+91 99446 87843",
-  telephoneConfirmed: false,
+  telephoneConfirmed: true,
   address: "5, Middle St",
   city: "Rameswaram",
   state: "Tamil Nadu",
@@ -27,8 +27,8 @@ export const business: BusinessInfo = {
     saturday: "6:00 AM – 10:00 PM",
     sunday: "6:00 AM – 10:00 PM",
   },
-  openingHoursConfirmed: false,
-  websiteUrl: "https://srisaravanas-textiles.com",
+  openingHoursConfirmed: true,
+  websiteUrl: "https://srisaravanastextiles.vercel.app",
   socialLinks: {},
 };
 
