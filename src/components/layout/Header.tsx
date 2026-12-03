@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, Phone } from "lucide-react";
 import { navigation } from "@/config/navigation";
 import { business, telHref } from "@/config/business";
+import { OpenNowBadge } from "@/components/layout/OpenNowBadge";
 
 export function Header() {
   const pathname = usePathname();
@@ -87,6 +88,7 @@ export function Header() {
           >
             <Phone size={18} aria-hidden="true" />
           </a>
+          <OpenNowBadge className="hidden md:inline-flex" />
           <button
             type="button"
             onClick={() => setOpen((prev) => !prev)}
@@ -131,6 +133,9 @@ export function Header() {
               <Phone size={16} aria-hidden="true" />
               {business.telephone}
             </a>
+          </li>
+          <li className="mt-2 border-t border-[var(--color-ivory-200)] pt-3">
+            <OpenNowBadge className="block w-fit mx-auto" />
           </li>
         </ul>
       </nav>
